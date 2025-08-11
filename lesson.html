@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>javascript</title>
+    </head>
+    <body>
+        <button onclick="push()" style="background-color: lightseagreen; color: whitesmoke; padding: 10px;">submit</button>
+        <button onclick="pull()" style="background-color:blue; color: whitesmoke; padding: 10px;">save</button>
+
+        <script>
+
+            class ticket {
+                submit(name, age){
+
+                alert(name + " has submitted the form and his age is " + age)
+                }
+            
+
+            cancel(name,age){
+                alert(name + " has cancelled the form and his age is " +  age)
+            }
+        }
+
+            class lesson extends ticket {
+                sun(){
+                    alert("submitting the form")
+                }
+            }
+
+            var john =new ticket
+
+            function push(){
+                john.submit("John", 25)
+            }
+
+            var joe  = new ticket
+
+                function pull() {
+              joe.cancel("Joe", 30)
+             }
+
+            var jane=new lesson () 
+
+            jane.push("Jane", 22)
+            
+
+
+        </script>
+
+
+    </body>
+</html>
